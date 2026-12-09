@@ -1,0 +1,1 @@
+Replace image placeholders referenced in the HTML with your own JPG/PNG/WebP files. Keep the referenced filenames or update the HTML src paths.
